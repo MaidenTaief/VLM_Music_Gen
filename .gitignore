@@ -1,0 +1,129 @@
+# VLM Music Generation - Git Ignore File
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+music_env/
+venv/
+env/
+ENV/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Data Files (too large for git)
+data/
+datasets/
+*.wav
+*.mp3
+*.flac
+*.mid
+*.midi
+*.pkl
+*.pickle
+
+# Model Files (too large for git)
+models/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pb
+*.onnx
+
+# Generated Outputs
+outputs/
+generated/
+results/
+logs/
+runs/
+wandb/
+
+# Cache
+.cache/
+*.cache
+.pytest_cache/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.out
+
+# Audio Processing
+*.spec
+*.stft
+spectrograms/
+mel_spectrograms/
+
+# Training Artifacts
+tensorboard_logs/
+mlflow_runs/
+experiments/
+
+# Large Dependencies
+node_modules/
+.npm
+
+# Documentation Build
+docs/_build/
+site/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Compressed Files
+*.zip
+*.tar.gz
+*.rar

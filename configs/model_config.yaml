@@ -1,0 +1,56 @@
+# VLM Music Generation - Model Configuration
+
+model:
+  name: "VLM_MusicGen"
+  version: "0.1.0"
+  
+  # Audio processing
+  audio:
+    sample_rate: 22050
+    n_mels: 128
+    hop_length: 512
+    win_length: 2048
+    
+  # Text processing  
+  text:
+    max_length: 77
+    model_name: "openai/clip-vit-base-patch32"
+    
+  # Vision processing
+  vision:
+    image_size: 224
+    model_name: "openai/clip-vit-base-patch32"
+    
+  # Multi-modal fusion
+  fusion:
+    hidden_dim: 2048
+    num_heads: 8
+    num_layers: 6
+    dropout: 0.1
+    
+  # Generation model
+  generation:
+    type: "diffusion"
+    num_steps: 50
+    guidance_scale: 7.5
+    
+# Training settings
+training:
+  batch_size: 4
+  learning_rate: 1e-4
+  num_epochs: 100
+  warmup_steps: 1000
+  weight_decay: 0.01
+  
+# Evaluation
+evaluation:
+  metrics:
+    - "fad"  # Frechet Audio Distance
+    - "inception_score"
+    - "clip_score"
+    
+# Hardware
+hardware:
+  device: "auto"  # auto, cpu, cuda
+  mixed_precision: true
+  gradient_checkpointing: true

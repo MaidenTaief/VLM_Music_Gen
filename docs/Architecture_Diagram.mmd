@@ -1,0 +1,63 @@
+graph TD
+    A["Input Sources"] --> B["Decomposition Engine"]
+    B --> C["Audio Processing"]
+    B --> D["MIDI Processing"]
+    B --> E["Visual Processing"]
+    B --> F["Lyrics Processing"]
+    
+    C --> C1["WaveNet Temporal<br/>Sequences"]
+    C --> C2["Source Separation<br/>(Demucs)"]
+    C --> C3["Mel-Spectrogram<br/>Generation"]
+    
+    D --> D1["Note Extraction<br/>(music21)"]
+    D --> D2["Graph Network<br/>Construction"]
+    D --> D3["Instrument<br/>Separation"]
+    
+    E --> E1["Spectrogram to<br/>Image Conversion"]
+    E --> E2["Visual Feature<br/>Extraction"]
+    E --> E3["Image<br/>Augmentation"]
+    
+    F --> F1["Text Processing<br/>& Alignment"]
+    F --> F2["Semantic<br/>Embeddings"]
+    F --> F3["Temporal<br/>Synchronization"]
+    
+    C1 --> G["Multi-Modal Fusion<br/>(VLM-A)"]
+    C2 --> G
+    C3 --> G
+    D1 --> G
+    D2 --> G
+    D3 --> G
+    E1 --> G
+    E2 --> G
+    E3 --> G
+    F1 --> G
+    F2 --> G
+    F3 --> G
+    
+    G --> H["Unified Latent<br/>Space"]
+    H --> I["Spatial Diffusion<br/>Model"]
+    I --> J["Generation<br/>Controller"]
+    
+    J --> K["Smoothness<br/>Constraints"]
+    J --> L["Harmonic<br/>Guidance"]
+    J --> M["Temporal<br/>Consistency"]
+    
+    K --> N["Reconstruction<br/>Pipeline"]
+    L --> N
+    M --> N
+    
+    N --> O1["Audio<br/>Synthesis"]
+    N --> O2["MIDI<br/>Generation"]
+    N --> O3["Spectrogram<br/>Images"]
+    N --> O4["Synchronized<br/>Lyrics"]
+    
+    O1 --> P["Generated<br/>Music"]
+    O2 --> P
+    O3 --> P
+    O4 --> P
+    
+    style A fill:#e1f5fe
+    style B fill:#f3e5f5
+    style G fill:#fff3e0
+    style I fill:#e8f5e8
+    style P fill:#ffebee
